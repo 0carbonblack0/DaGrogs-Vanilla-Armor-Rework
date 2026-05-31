@@ -67,6 +67,6 @@ Equipment name - material - class - inserts
 
 //Helmets and Faceshields
 
-- Maska Helmet- Steel - 5 All
+- Maska Helmet- Steel - 6 F - 5 B, S
 - Neosteel Helmet - Steel  - 5 All
 - Neosteel Faceshield - Steel - 6
